@@ -1,0 +1,28 @@
+# ========================
+# AI Service
+# ========================
+ai-service/venv/
+ai-service/.idea/
+ai-service/__pycache__/
+ai-service/*.pyc
+ai-service/*.pt
+ai-service/*.mp4
+
+# ========================
+# Backend
+# ========================
+backend/target/
+backend/.idea/
+backend/*.log
+
+# ========================
+# Root IDE
+# ========================
+.idea/
+.vscode/
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
